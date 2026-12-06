@@ -11,6 +11,7 @@
       "fileMatch": ["^.github/workflows/build\\.yaml?$"],
       "fileFormat": "yaml",
       "matchStrings": ["[env.{'currentValue': hugo}]"],
+      "extractVersionTemplate": "^v(?<version>.*)$",
       "depNameTemplate": "hugo",
       "packageNameTemplate": "gohugoio/hugo",
       "datasourceTemplate": "github-releases"
