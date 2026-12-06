@@ -10,7 +10,7 @@ on:
       - master
 
 env:
-  hugo: "v0.171.1"
+  hugo: "0.171.1"
 
 jobs:
   build:
